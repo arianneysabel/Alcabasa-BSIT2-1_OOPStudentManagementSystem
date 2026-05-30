@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: #FAFAFA;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.studentmanagementsystem.Controller">
+   <children>
+      <Rectangle arcWidth="5.0" fill="#ff006a" height="58.0" stroke="#db0f50" strokeType="INSIDE" width="600.0" />
+      <Label layoutX="23.0" layoutY="69.0" text="Name" />
+      <TextField fx:id="txtName" layoutX="14.0" layoutY="91.0" prefHeight="26.0" prefWidth="222.0" style="-fx-background-color: white; -fx-border-color: #B0BEC5; -fx-border-width: 1.5; -fx-border-radius: 8; -fx-background-radius: 8;" />
+      <Label layoutX="258.0" layoutY="69.0" text="Course" />
+      <TextField fx:id="txtCourse" layoutX="250.0" layoutY="91.0" style="-fx-background-color: white; -fx-border-color: #B0BEC5; -fx-border-width: 1.5; -fx-background-radius: 8; -fx-border-radius: 8;" />
+      <ChoiceBox fx:id="cbYear" layoutX="413.0" layoutY="91.0" prefWidth="150.0" style="-fx-background-color: white; -fx-border-color: #B0BEC5; -fx-border-width: 1.5; -fx-background-radius: 8; -fx-border-radius: 8;" />
+      <Label layoutX="420.0" layoutY="69.0" text="Year Level" />
+      <Button layoutX="23.0" layoutY="131.0" mnemonicParsing="false" onAction="#addStudent" prefHeight="26.0" prefWidth="55.0" style="-fx-background-color: #C8E6C9; -fx-border-color: #81C784; -fx-border-radius: 10; -fx-background-radius: 10; -fx-text-fill: #1B5E20; -fx-font-weight: BOLD; -fx-border-width: 2;" text="Add" />
+      <Button layoutX="88.0" layoutY="131.0" mnemonicParsing="false" onAction="#updateStudent" prefHeight="30.0" prefWidth="66.0" style="-fx-background-color: #FFF9C4; -fx-border-color: #FFD54F; -fx-border-width: 2; -fx-background-radius: 10; -fx-border-radius: 10; -fx-text-fill: #F57F17; -fx-font-weight: bold;" text="Update" />
+      <Button layoutX="165.0" layoutY="132.0" mnemonicParsing="false" onAction="#deleteStudent" prefHeight="30.0" prefWidth="66.0" style="-fx-background-color: #FFCDD2; -fx-border-color: #E57373; -fx-border-width: 2; -fx-border-radius: 10; -fx-background-radius: 10; -fx-text-fill: #B71C1C; -fx-font-weight: bold;" text="Delete" />
+      <Button layoutX="244.0" layoutY="132.0" mnemonicParsing="false" onAction="#clearFields" prefHeight="26.0" prefWidth="55.0" style="-fx-background-image: #ECEFF1; -fx-border-color: #90A4AE; -fx-border-width: 2; -fx-background-radius: 10; -fx-border-radius: 10; -fx-text-fill: #37474F; -fx-font-weight: bold;" text="Clear" />
+      <TableView fx:id="table" layoutX="7.0" layoutY="175.0" prefHeight="218.0" prefWidth="586.0" style="-fx-background-color: #FFF0F5; -fx-border-color: #ff006a;">
+        <columns>
+          <TableColumn fx:id="colId" prefWidth="75.0" text="ID" />
+          <TableColumn fx:id="colName" prefWidth="236.800048828125" text="Name" />
+            <TableColumn fx:id="colCourse" prefWidth="130.39996337890625" text="Course" />
+            <TableColumn fx:id="colYear" prefWidth="113.5999755859375" text="Year Level" />
+        </columns>
+      </TableView>
+      <Text fill="WHITE" layoutX="16.0" layoutY="29.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Student Record Management System">
+         <font>
+            <Font name="Georgia Bold" size="20.0" />
+         </font>
+      </Text>
+      <Text fill="WHITE" layoutX="18.0" layoutY="45.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Student Information Directory">
+         <font>
+            <Font name="Cambria Italic" size="13.0" />
+         </font>
+      </Text>
+   </children>
+</AnchorPane>
